@@ -1,5 +1,7 @@
 # ESP32-Smart-AI-Bot-Khangniny
 Robot trợ lý ảo AI sử dụng ESP32-S3, giao tiếp giọng nói tiếng Việt và thiết kế khung đồng thủ công.
+<img width="959" height="500" alt="image" src="https://github.com/user-attachments/assets/d473194b-1fdb-469d-bbe5-f369049608aa" />
+
 # 🤖 Dự Án Robot Trợ Lý Ảo AI XiaoZhi (Phiên Bản Khung Đồng)
 
 Dự án phát triển robot tự hành giao tiếp giọng nói AI thời gian thực, chế tác thủ công với khung đồng nghệ thuật. Đồ án ứng dụng Kỹ thuật Điều khiển & Tự động hóa.
